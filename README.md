@@ -8,7 +8,7 @@ App für das Würfelspiel Kniffel, gebaut nach dem Vorbild von
 - **Labor (Mac, Node):** Bots spielen zehntausende Partien, um Strategien zu finden und Stufen zu
   erzeugen und zu vermessen.
 - **Simulation (optional, auch in der App):** Durchschnitte je Partie, Runde und Feld.
-- **Später:** Online-Mehrspieler über einen Raum-Link.
+- **Online-Mehrspieler** (Phase 10) wird nicht gebaut; das Projekt endet mit Phase 9.
 
 ## Stand
 
@@ -135,7 +135,4 @@ kniffel/
 └─ docs/        Regeln, Architekturentscheidungen, Laborberichte
 ```
 
-`protocol/` und `server/` kommen mit der Mehrspieler-Phase dazu.
-
-Abhängigkeiten zeigen nur nach innen: `app → sim → bots → engine`, `lab → sim → bots → engine` und
-später `server → protocol → bots → engine`.
+Abhängigkeiten zeigen nur nach innen: `app → sim → bots → engine` und `lab → sim → bots → engine`.
