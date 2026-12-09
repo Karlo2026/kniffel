@@ -12,7 +12,10 @@ App für das Würfelspiel Kniffel, gebaut nach dem Vorbild von
 
 ## Stand
 
-- Phase 8 „Simulation in der App“ ist abgeschlossen: Seite „Simulation“ mit Web Workern, Export und
+- Phase 9 „Großmeister“ ist gemessen und **weggelassen**: Gegen den OptimalBot kommt er auf 50,3 %
+  Siegquote (etwa 2 Elo), das lohnt keine eigene Stufe ([ADR 0009](docs/adr/0009-grossmeister.md)).
+  Die Stufen bleiben Anfänger bis Meister.
+- Phase 8 „Simulation in der App“: Seite „Simulation“ mit Web Workern, Export und
   dem Vergleich „Meine Partien“ gegen den OptimalBot
   ([ADR 0008](docs/adr/0008-simulation-in-der-app.md)). Gleicher Seed liefert dieselben Zahlen wie
   `npm run lab -- simulate`.
