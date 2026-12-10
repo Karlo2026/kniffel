@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Moved } from './Moved.tsx';
 import type { Level } from '@kniffel/bots';
 import { MAX_BOTS } from '../session/match.ts';
 import { nearestLevel } from '../session/rating.ts';
@@ -39,6 +40,7 @@ export function StartScreen({
   const near = nearestLevel(levels, rating);
   return (
     <div className="screen start">
+      <Moved game="kniffel" />
       <h1 className="title">Kniffel</h1>
       <p className="subtitle">Fünf Würfel, dreizehn Felder, ein Block.</p>
       <h2>Gegner</h2>
