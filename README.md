@@ -1,5 +1,10 @@
 # Kniffel
 
+> **Umgezogen nach [spieltisch](https://github.com/karlo2026/spieltisch).** Blanko und Kniffel
+> gibt es jetzt zusammen als eine App unter https://karlo2026.github.io/spieltisch/, mit einem
+> gemeinsamen Mehrspieler-Server. Die Geschichte dieses Repos steckt im neuen Repo. Dieses Repo
+> ist archiviert und wird nicht mehr weiterentwickelt.
+
 App für das Würfelspiel Kniffel, gebaut nach dem Vorbild von
 [Blanko](https://github.com/karlo2026/blanko). Nur zur privaten Nutzung.
 
